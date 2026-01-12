@@ -1,0 +1,81 @@
+.mood-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #7b5cff, #4cc9f0);
+  color: #fff;
+  padding: 30px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* decorative shapes */
+.mood-wrapper::before,
+.mood-wrapper::after {
+  content: "";
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  filter: blur(50px);
+  opacity: 0.35;
+}
+
+.mood-wrapper::before {
+  top: -40px;
+  left: -40px;
+  background: #ffb3c6;
+}
+
+.mood-wrapper::after {
+  bottom: -40px;
+  right: -40px;
+  background: #c8ffd4;
+}
+
+.title {
+  font-size: 30px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  opacity: 0.9;
+  margin-bottom: 26px;
+}
+
+/* mood buttons grid */
+.mood-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  max-width: 420px;
+  width: 100%;
+}
+
+/* colorful mood cards */
+.mood-btn {
+  padding: 16px 14px;
+  border-radius: 16px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 700;
+  color: #1a1a1a;
+  background: #ffffff;
+  box-shadow: 0 12px 24px rgba(0,0,0,.18);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.mood-btn:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 16px 32px rgba(0,0,0,.22);
+}
+
+/* mood-specific colors */
+.mood-btn:nth-child(1) { background: #fff7c8; }
+.mood-btn:nth-child(2) { background: #ffd6ff; }
+.mood-btn:nth-child(3) { background: #dff9ff; }
+.mood-btn:nth-child(4) { background: #e8ffd9; }
